@@ -1,0 +1,22 @@
+# ROM, dump e dati estratti protetti
+*.nds
+*.sav
+*.dsv
+extract/
+roms/
+
+# Build, pacchetti esportati e cache locali
+*.bw
+dist/
+build/
+*.o
+*.dll
+*.so
+*.dylib
+.DS_Store
+Thumbs.db
+
+# Configurazioni locali dell'editor o di sistema
+.vscode/settings.json
+*.tmp
+*.bak
