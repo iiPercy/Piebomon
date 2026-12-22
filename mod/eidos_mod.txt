@@ -2,9 +2,10 @@
 name = Pokemon Black Sblipo
 order = 0
 api = 7
-author = I.D.P.
+description = We smoking that gas station weed
+author = I.D.P. and iiPercy027
 version = 0.1.0
 game = black
 eidos = 0.2.8
-code = mod.wasm
 limit.types = 19
+code = mod.wasm
