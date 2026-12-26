@@ -1,0 +1,10 @@
+# Written by kenon.
+name = Pokemon Black Sblipo
+order = 0
+api = 7
+author = I.D.P.
+version = 0.1.0
+game = black
+eidos = 0.2.8
+code = mod.wasm
+limit.types = 19
