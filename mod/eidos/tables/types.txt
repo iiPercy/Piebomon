@@ -1,4 +1,2 @@
 # Written by kenon: <type> = name <word> [plate <item>] [drive <item> <form>] icon <a/0/8/3 member> colors <RRGGBB...> label <a/1/5/9 member> button <6 RRGGBB> hof <particle> <palette> color <RRGGBB>.
-17 = name fairy icon 172 colors DB8FD4 FFFFFF label 113 button DE8BD5 C57BBD AC6AA4 8B5A8B 734A73 5A3952 hof 45 3 color DB8FD4
-18 = name rubber icon 173 colors D3490D E2EC98 label 114 button D54A08 BD4108 A43908 8B3108 732908 522000 hof 45 3 color D3490D
-19 = name sound icon 174 colors 38FFCD DAC8C8 label 115 button 39FFCD 31DEB4 29C59C 20A483 20836A 186252 hof 45 3 color 38FFCD
+17 = name fairy plate 747 icon 172 colors F6A5D5 9C4A7B label 113 button F6A4D5 D594BD BD7BA4 9C6A8B 835273 624152 hof 45 3 color F6A5D5
