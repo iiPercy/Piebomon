@@ -1,5 +1,5 @@
-#ifndef PIEBOMON_LOG_H
-#define PIEBOMON_LOG_H
+#ifndef LOG_H
+#define LOG_H
 
 #include <stddef.h>
 #include <stdint.h>

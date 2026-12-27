@@ -1,10 +1,11 @@
 /*
- * Entrypoint della mod. Registra gli handler esportati dai moduli in src/.
+ * Entrypoint della mod.
  */
 
 #include "eidos_wasm.h"
 #include "level_cap.h"
 #include "log.h"
+#include "dev_test.h"
 
 static int32_t on_battle_start(EidosEvent *event)
 {
@@ -39,7 +40,7 @@ int32_t eidos_mod_start(void)
         mod_log("error: failed to bind EIDOS_EVENT_MON_EXP");
         return rc;
     }
-
+    dev_test_run();
     return 0;
 }
 

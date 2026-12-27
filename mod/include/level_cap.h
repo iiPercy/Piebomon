@@ -1,5 +1,5 @@
-#ifndef PIEBOMON_LEVEL_CAP_H
-#define PIEBOMON_LEVEL_CAP_H
+#ifndef LEVEL_CAP_H
+#define LEVEL_CAP_H
 
 #include "eidos_wasm.h"
 

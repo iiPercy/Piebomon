@@ -3,7 +3,7 @@
 
 /* Scaletta da docs/level-caps.md (prima della palestra successiva). */
 static const uint8_t k_level_caps[] = {
-    20,  /* 0 medaglie -> Levantopoli (Spighetto/Chicco/Maisello) */
+    5,  /* 0 medaglie -> Levantopoli (Spighetto/Chicco/Maisello) */
     30,  /* 1 medaglia -> Zefiropoli (Aloe) */
     40,  /* 2 medaglie -> Austropoli (Artemisio) */
     50,  /* 3 medaglie -> Sciroccopoli (Camelia) */
