@@ -1,0 +1,6 @@
+language 1
+rule item_rusted_shield on battle.damage
+when held_item[event.target] == 756
+when species[event.target] == 954
+when event.amount > 1
+do set event.amount event.amount * 4 / 5

@@ -1,0 +1,6 @@
+language 1
+rule item_mask_hearthflame on battle.damage
+when held_item[event.attacker] == 753
+when species[event.attacker] == 1082
+when move_type[event.move] != 9
+do set event.amount event.amount * 6 / 5

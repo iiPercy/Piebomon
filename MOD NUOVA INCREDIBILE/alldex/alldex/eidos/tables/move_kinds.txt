@@ -1,0 +1,12 @@
+# Gen 6-9 move kinds (bite, pulse, ball, powder, one_hit)
+600 = powder
+618 = pulse
+676 = ball
+690 = ball
+706 = bite
+746 = bite
+750 = powder
+755 = bite
+780 = ball
+805 = pulse
+903 = ball

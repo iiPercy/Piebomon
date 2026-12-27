@@ -1,0 +1,58 @@
+# Gen 6-9 Ability Handlers (eidos 0.2.11+ native bases & parameterized vanilla bases)
+165 = aroma_veil  # Aroma Veil
+166 = flower_veil  # Flower Veil
+167 = cheek_pouch  # Cheek Pouch
+168 = protean  # Protean
+169 = fur_coat  # Fur Coat
+170 = magician  # Magician
+171 = bulletproof  # Bulletproof
+172 = 128 stat=spatk  # Competitive
+173 = strong_jaw  # Strong Jaw
+174 = refrigerate  # Refrigerate
+175 = sweet_veil  # Sweet Veil
+176 = stance_change  # Stance Change
+177 = gale_wings  # Gale Wings
+178 = mega_launcher  # Mega Launcher
+179 = grass_pelt  # Grass Pelt
+180 = symbiosis  # Symbiosis
+181 = tough_claws  # Tough Claws
+182 = pixilate  # Pixilate
+184 = aerilate  # Aerilate
+185 = parental_bond  # Parental Bond
+186 = boost_type type=dark ratio=1.33  # Dark Aura
+187 = boost_type type=fairy ratio=1.33  # Fairy Aura
+189 = 2 + 18 type=fire ratio=1.0  # Primordial Sea
+190 = 70 + 18 type=water ratio=1.0  # Desolate Land
+191 = 13  # Delta Stream
+195 = hit_type_stat type=water stat=def stages=2  # Water Compaction
+199 = boost_type type=water ratio=2.0 + 41  # Water Bubble
+200 = boost_type type=steel ratio=1.5  # Steelworker
+206 = galvanize  # Galvanize
+215 = 106  # Innards Out
+217 = boost_type type=electric ratio=1.5  # Transistor
+218 = guard_kind kind=contact ratio=0.5  # Fluffy
+220 = ko_stat stat=spatk stages=1  # Soul-Heart
+222 = boost_type type=dragon ratio=1.5  # Dragon's Maw
+223 = ko_stat stat=atk stages=1  # Chilling Neigh
+224 = ko_stat stat=spatk stages=1  # Beast Boost
+225 = guard_kind kind=special ratio=0.75  # Vessel of Ruin
+230 = 29  # Full Metal Body
+231 = 136  # Shadow Shield
+232 = 116  # Prism Armor
+234 = entry_stat stat=atk stages=1  # Intrepid Sword
+235 = entry_stat stat=def stages=1  # Dauntless Shield
+236 = protean  # Libero
+237 = ko_stat stat=spatk stages=1  # Grim Neigh
+239 = hit_type_stat type=fire stat=atk stages=1 + 41  # Thermal Exchange
+240 = 29  # Mirror Armor
+241 = 157 type=fire stat=def stages=2  # Well-Baked Body
+242 = 11 type=ground  # Earth Eater
+243 = hit_type_stat type=fire type.2=water stat=speed stages=6  # Steam Engine
+244 = boost_kind kind=sound ratio=1.3 + guard_kind kind=sound ratio=0.5  # Punk Rock
+245 = 45  # Sand Spit
+246 = guard_kind kind=special ratio=0.5  # Ice Scales
+247 = boost_type type=rock ratio=1.5  # Rocky Payload
+249 = 17 + 41 + 15 + 7  # Purifying Salt
+252 = boost_type type=steel ratio=1.5  # Steely Spirit
+254 = guard_kind kind=physical ratio=0.75  # Tablets of Ruin
+255 = boost_kind kind=physical ratio=1.5  # Gorilla Tactics

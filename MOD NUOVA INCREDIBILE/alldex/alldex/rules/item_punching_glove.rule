@@ -1,0 +1,5 @@
+language 1
+rule item_punching_glove on battle.damage
+when held_item[event.attacker] == 751
+when table.punch_moves[event.move] == 1
+do set event.amount event.amount * 11 / 10

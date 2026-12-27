@@ -1,0 +1,5 @@
+language 1
+rule ab_sharpness on battle.damage
+when ability[event.attacker] == 250
+when table.slicing_moves[event.move] == 1
+do set event.amount event.amount * 3 / 2

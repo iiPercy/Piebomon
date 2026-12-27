@@ -1,0 +1,20 @@
+# Boss trainer_id -> Signature Mega Stone item_id
+23 = 713  # eelektross-mega
+24 = 710  # excadrill-mega
+25 = 707  # skarmory-mega
+131 = 708  # froslass-mega
+132 = 704  # dragonite-mega
+133 = 704  # dragonite-mega
+228 = 714  # chandelure-mega
+229 = 723  # hawlucha-mega
+230 = 712  # scrafty-mega
+231 = 686  # gallade-mega
+232 = 694  # metagross-mega
+407 = 699  # salamence-mega
+494 = 685  # altaria-mega
+495 = 685  # altaria-mega
+496 = 685  # altaria-mega
+567 = 677  # garchomp-mega
+586 = 676  # absol-mega
+587 = 676  # absol-mega
+default = 0

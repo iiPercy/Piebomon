@@ -1,0 +1,6 @@
+language 1
+rule assault_vest_def on battle.damage
+when held_item[event.target] == 746
+when table.move_category[event.move] == 2
+when event.amount > 1
+do set event.amount event.amount * 2 / 3

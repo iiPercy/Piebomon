@@ -1,0 +1,11 @@
+# Written by kenon: <id> = <works like id> [key=value ...] (eidos battle handlers).
+747 = 298 type=fairy
+748 = 244 type=fairy
+749 = 184 ratio=0.5 type=fairy
+750 = 545 stages=1 stat=spdef
+752 = 243 type=water
+753 = 249 type=fire
+754 = 238 type=rock
+755 = 233 type=steel
+758 = 298 type=rubber
+760 = 298 type=sound

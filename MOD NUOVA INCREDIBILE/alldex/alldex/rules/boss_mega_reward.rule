@@ -1,0 +1,10 @@
+language 1
+rule boss_mega_reward on battle.end
+when event.outcome == 0
+when event.wild == 0
+when state.last_trainer > 0
+when table.boss_mega_stones[state.last_trainer] > 0
+when state.boss_stone_given[table.boss_mega_stones[state.last_trainer]] == 0
+do set state.boss_stone_given[table.boss_mega_stones[state.last_trainer]] 1
+do give table.boss_mega_stones[state.last_trainer] 1
+do message @bw.msg.boss_stone
