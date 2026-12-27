@@ -1,0 +1,6 @@
+language 1
+rule ab_delta_stream on battle.damage
+when ability[event.target] == 191
+when move_type[event.move] == 5 || move_type[event.move] == 12 || move_type[event.move] == 14
+when event.amount > 1
+do set event.amount event.amount / 2

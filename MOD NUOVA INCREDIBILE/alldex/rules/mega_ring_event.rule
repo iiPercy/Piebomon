@@ -1,0 +1,13 @@
+language 1
+rule mega_ring_event on item.add
+when event.item == 651
+when state.mega_ring == 0
+do set state.mega_ring 1
+    do give 652 1
+    do give 653 1
+    do give 654 1
+    do give 655 1
+    do give 683 1
+    do give 669 1
+    do give 682 1
+    do message @bw.msg.mega_starters

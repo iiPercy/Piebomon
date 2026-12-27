@@ -1,0 +1,7 @@
+language 1
+rule mega_ring_gate on battle.gimmick
+when event.side == 0
+when event.kind == 1
+when item_count[651] == 0
+do refuse
+do message @bw.msg.mega_gate

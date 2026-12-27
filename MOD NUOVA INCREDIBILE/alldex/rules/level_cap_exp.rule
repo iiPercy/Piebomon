@@ -1,0 +1,5 @@
+language 1
+rule level_cap_exp on mon.exp
+when setting.level_cap == 1
+when level[event.mon] >= table.caps[badges]
+do set event.amount 0

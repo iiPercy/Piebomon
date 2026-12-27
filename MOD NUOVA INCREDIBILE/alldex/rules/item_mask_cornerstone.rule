@@ -1,0 +1,6 @@
+language 1
+rule item_mask_cornerstone on battle.damage
+when held_item[event.attacker] == 754
+when species[event.attacker] == 1082
+when move_type[event.move] != 5
+do set event.amount event.amount * 6 / 5

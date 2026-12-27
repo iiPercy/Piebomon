@@ -1,0 +1,5 @@
+language 1
+rule ab_neuroforce on battle.damage
+when ability[event.attacker] == 233
+when event.effectiveness == 3
+do set event.amount event.amount * 5 / 4

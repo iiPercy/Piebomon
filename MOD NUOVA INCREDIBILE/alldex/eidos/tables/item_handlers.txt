@@ -1,0 +1,9 @@
+# Gen 6-9 Competitive Item Handlers (eidos 0.2.11+)
+747 = 298 type=fairy  # Pixie Plate
+748 = 244 type=fairy  # Fairy Feather
+749 = 184 type=fairy ratio=0.5  # Roseli Berry
+750 = 545 stat=spdef stages=1  # Luminous Moss
+752 = 243 type=water  # Wellspring Mask
+753 = 249 type=fire  # Hearthflame Mask
+754 = 238 type=rock  # Cornerstone Mask
+755 = 233 type=steel  # Rusted Sword

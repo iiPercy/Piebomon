@@ -1,0 +1,4 @@
+language 1
+rule track_boss_trainer on battle.trainer_mon
+when event.index == 0
+do set state.last_trainer event.trainer_id

@@ -1,0 +1,5 @@
+language 1
+rule ab_sword_of_ruin on battle.damage
+when ability[event.attacker] == 251
+when move_class[event.move] == 1
+do set event.amount event.amount * 4 / 3

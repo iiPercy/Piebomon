@@ -1,0 +1,6 @@
+language 1
+rule assault_vest_block on battle.action
+when event.action == 0
+when held_item[event.mon] == 746
+when table.move_category[event.move] == 0
+do refuse

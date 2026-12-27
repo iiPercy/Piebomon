@@ -1,0 +1,5 @@
+language 1
+rule ab_beads_of_ruin on battle.damage
+when ability[event.attacker] == 253
+when move_class[event.move] == 2
+do set event.amount event.amount * 4 / 3

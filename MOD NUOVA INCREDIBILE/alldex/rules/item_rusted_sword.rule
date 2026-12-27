@@ -1,0 +1,6 @@
+language 1
+rule item_rusted_sword on battle.damage
+when held_item[event.attacker] == 755
+when species[event.attacker] == 953
+when move_type[event.move] != 8
+do set event.amount event.amount * 6 / 5
