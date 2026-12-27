@@ -6,7 +6,6 @@ author = Project Holon AllDex e anche il team di Lavirca Software Production
 version = 1.2.0
 name.es = Project Holon: BetterBWRedux
 description.es = Expansion Gen 1-9, 99 Megas y Primigenios, 361 animaciones 3D, 61 habilidades y 12 objetos Gen 6-9, tipo Hada y Dobles VGC
-lang = en
 limit.items = 757
 limit.moves = 920
 limit.species = 1344
