@@ -1,3 +1,4 @@
 option level_cap bool @bw.set.cap on
 option exp_boost bool @bw.set.exp on
 option exp_share bool @bw.set.share on
+option battle_format choice "Battle Format" Default|Single|Double|Triple|Rotation

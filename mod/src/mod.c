@@ -1,39 +1,30 @@
-/*
- * A code mod. It is built to mod.wasm and loaded by eidos.
- *
- * This example logs when it starts and when a battle begins. It changes
- * nothing in the game. Add handlers with eidos_on, one per event. A handler
- * is registered by its function table index, which is its address.
- */
-
 #include "eidos_wasm.h"
+
+int32_t pb_battle_format_init(void);
 
 static void say(const char *text)
 {
-    uint32_t length = 0;
-    while (text[length] != '\0') {
-        length++;
+    uint32_t len = 0;
+    while (text[len] != '\0') {
+        len++;
     }
-    eidos_log(text, length);
-}
-
-/* Runs when a battle starts. */
-static int32_t on_battle_start(EidosEvent *event)
-{
-    (void)event;
-    say("a battle started");
-    return EIDOS_EVENT_CONTINUE;
+    eidos_log(text, len);
 }
 
 EIDOS_EXPORT("eidos_mod_start")
 int32_t eidos_mod_start(void)
 {
-    say("mod started");
-    return eidos_on(EIDOS_EVENT_BATTLE_START, (uint32_t)(uintptr_t)on_battle_start);
+    int32_t rc = pb_battle_format_init();
+    if (rc != 0) {
+        say("[pb] init failed");
+        return rc;
+    }
+    say("[pb] mod started");
+    return 0;
 }
 
 EIDOS_EXPORT("eidos_mod_stop")
 void eidos_mod_stop(void)
 {
-    say("mod stopped");
+    say("[pb] mod stopped");
 }
