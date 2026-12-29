@@ -1,0 +1,6 @@
+language 1
+rule ab_purifying_salt on battle.damage
+when ability[event.target] == 249
+when move_type[event.move] == 7
+when event.amount > 1
+do set event.amount event.amount / 2

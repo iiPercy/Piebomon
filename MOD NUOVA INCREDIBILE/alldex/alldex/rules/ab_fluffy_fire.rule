@@ -1,0 +1,5 @@
+language 1
+rule ab_fluffy_fire on battle.damage
+when ability[event.target] == 218
+when move_type[event.move] == 9
+do set event.amount event.amount * 2

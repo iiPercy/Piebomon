@@ -1,0 +1,5 @@
+language 1
+rule item_booster_energy on battle.damage
+when held_item[event.attacker] == 757
+when table.paradox_species[species[event.attacker]] == 1
+do set event.amount event.amount * 13 / 10

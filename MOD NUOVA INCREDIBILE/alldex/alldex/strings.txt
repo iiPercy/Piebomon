@@ -1,0 +1,9 @@
+# BetterBWRedux English UI & rule strings (eidos 0.2.8+)
+bw.set.cap = Badge Level Cap (15-80)
+bw.set.exp = EXP x1.5 (anti-grind)
+bw.set.share = Modern Party Exp. Share
+bw.msg.cap = You reached the Level Cap for your current Badge!
+bw.msg.welcome = BetterBWRedux active!
+bw.msg.mega_starters = Prof. Juniper also handed you all 7 Kanto & Hoenn Starter Mega Stones!
+bw.msg.mega_gate = You need the Mega Ring from Prof. Juniper (Nimbasa Gate) to Mega Evolve.
+bw.msg.boss_stone = You received a Mega Stone as a victory reward!

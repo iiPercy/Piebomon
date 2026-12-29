@@ -1,0 +1,9 @@
+# BetterBWRedux Spanish UI & rule strings (eidos 0.2.8+)
+bw.set.cap = Level Cap por medalla (15-80)
+bw.set.exp = EXP x1.5 (anti-grindeo)
+bw.set.share = Repartir Exp. moderno (equipo)
+bw.msg.cap = ¡Has alcanzado el Level Cap de tu medalla actual!
+bw.msg.welcome = ¡BetterBWRedux activo!
+bw.msg.mega_starters = ¡La Prof.ª Encina también te entregó las 7 Megapiedras iniciales de Kanto y Hoenn!
+bw.msg.mega_gate = Necesitas el Mega-Aro de la Prof.ª Encina (Acceso Mayólica) para megaevolucionar.
+bw.msg.boss_stone = ¡Has recibido una Megapiedra por tu victoria!

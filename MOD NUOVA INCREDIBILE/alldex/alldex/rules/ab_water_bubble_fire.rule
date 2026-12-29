@@ -1,0 +1,6 @@
+language 1
+rule ab_water_bubble_fire on battle.damage
+when ability[event.target] == 199
+when move_type[event.move] == 9
+when event.amount > 1
+do set event.amount event.amount / 2
