@@ -41,6 +41,6 @@ rule = battle.damage rules/item_rusted_shield.rule
 rule = battle.damage rules/item_booster_energy.rule
 eidos = 0.2.10
 settings = settings.txt
-limit.types = 19
 limit.species = 1344
 limit.items = 761
+limit.types = 17

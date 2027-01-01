@@ -7,5 +7,5 @@
 753 = 249 type=fire
 754 = 238 type=rock
 755 = 233 type=steel
-758 = 298 type=rubber
-760 = 298 type=sound
+758 = 298
+760 = 298
